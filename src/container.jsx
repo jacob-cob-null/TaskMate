@@ -1,9 +1,11 @@
+import Profile from "./profile/Profile";
+
 const Container = () => {
   return (
     <div className="w-[1200px] h-[600px] grid grid-cols-[250px_1fr_300px] shadow-lg gap-3">
       <div className="grid grid-rows-[1fr_200px] gap-3">
         {/*Profile*/}
-        <div className="bg-white rounded-2xl"></div>
+        <Profile />
         {/*Spotify */}
         <div className="bg-white rounded-2xl"></div>
       </div>
